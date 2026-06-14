@@ -1,0 +1,18 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+.insforge/
+
+# Dependencies & build output
+node_modules/
+dist/
+release/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
+
+# Encrypted key store (runtime userData; ignore if copied locally)
+flicky-keys.json
